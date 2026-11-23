@@ -1,5 +1,18 @@
 # Draft Stage（配布用）
 
+> ## Draft Stage は LoL HUD Overlay に入りました / Draft Stage is now part of LoL HUD Overlay
+>
+> **LoL HUD Overlay 1.0.0** から、Draft Stage はそのドラフト（BAN/PICK）の機能になりました。これからの更新は LoL HUD Overlay にだけ出ます。Draft Stage には新しい版は出ません。
+>
+> - 入れ方: [LoL HUD Overlay の Releases](https://github.com/penguinwokrs/lol-hud-overlay-releases/releases/latest) から `LoL-HUD-Overlay_*_x64-setup.exe` を入れてください。ドラフトの機能は既定でオンです
+> - 初めて起動したとき、Draft Stage の設定・シリーズの記録・ロゴを一度だけ写します（元は消しません）。古い Draft Stage をアンインストールするかを 1 回だけ聞きます
+> - OBS の `http://127.0.0.1:7781/` は、そのまま LoL HUD Overlay のドラフト（`http://127.0.0.1:7780/draft/`）へ転送されます。新しく設定するときは `http://127.0.0.1:7780/draft/` を使ってください
+> - 不具合・要望は [LoL HUD Overlay の Issues](https://github.com/penguinwokrs/lol-hud-overlay-releases/issues/new/choose) へお願いします
+>
+> From **LoL HUD Overlay 1.0.0**, Draft Stage is the draft (ban/pick) feature of LoL HUD Overlay. New versions are released only as LoL HUD Overlay. Install it from [LoL HUD Overlay releases](https://github.com/penguinwokrs/lol-hud-overlay-releases/releases/latest); your Draft Stage data is copied on first launch, and `http://127.0.0.1:7781/` keeps working by redirecting to `http://127.0.0.1:7780/draft/`.
+>
+> 以下は、これまでの Draft Stage の説明です。 / Below is the previous Draft Stage readme.
+
 League of Legends のカスタムゲームの BAN/PICK を、大会配信風の画面で表示する、無料の Windows アプリの配布場所です。カスタムゲームに観戦者として入った PC で使います。ソースコードはここにはありません。
 
 紹介・使い方・よくある質問: https://lolhud.penguinwokrs.app/draft/
